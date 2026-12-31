@@ -1,0 +1,6 @@
+{
+  "name": "Mazaya Home Spa",
+  "description": "24-hour on-call private spa & wellness editorial dispatch in Jakarta for local and international guests. Body massage, Javanese lulur, totok wajah, deep tissue, Swedish, and sensory body-to-body therapy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
