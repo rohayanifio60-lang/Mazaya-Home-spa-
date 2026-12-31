@@ -47,7 +47,7 @@ The production static bundle is generated in `dist/` with relative asset paths (
 This repository includes `.github/workflows/deploy.yml`, which automatically installs dependencies (`npm install`), runs unit tests, runs TypeScript verification, builds `dist/` (preserving `CNAME` if present), and deploys to GitHub Pages.
 
 1. Push all files (including `.github/workflows/deploy.yml`) to the `main` branch.
-2. In your GitHub repository, open **Settings -> Pages -> Build and deployment**.
-3. Set **Source** to **GitHub Actions** (do *not* leave it on "Deploy from a branch", otherwise GitHub attempts a legacy Jekyll build instead of Vite).
+2. In your GitHub repository **Settings -> General**, ensure visibility is **Public** (GitHub Free accounts only allow GitHub Pages on public repositories).
+3. Open **Settings -> Pages -> Build and deployment** and set **Source** to **GitHub Actions** (do *not* leave it on "Deploy from a branch").
 4. If using a custom domain, keep your `CNAME` file in the repository root — the workflow automatically copies it into `dist/CNAME`.
 5. Re-run or push to `main` to publish live.
